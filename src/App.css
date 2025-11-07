@@ -1,0 +1,199 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.app-header {
+  text-align: center;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 2rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.app-subtitle {
+  margin: 0.5rem 0 0 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  align-items: center;
+  width: 100%;
+}
+
+/* Instructions section */
+.instructions {
+  width: 100%;
+  max-width: 800px;
+  background: linear-gradient(135deg, rgba(100, 108, 255, 0.1), rgba(100, 108, 255, 0.05));
+  border: 1px solid rgba(100, 108, 255, 0.3);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1rem;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.instructions-content h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.instructions-content ol {
+  margin: 0 0 1rem 0;
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
+
+.instructions-content li {
+  margin-bottom: 0.5rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.instructions-note {
+  margin: 1rem 0 0 0;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Controls section grouping */
+.controls-section {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+/* Responsive layout for different viewport widths (320px to 1920px) */
+
+/* Small mobile devices (320px - 480px) */
+@media (max-width: 480px) {
+  .app {
+    padding: 0.75rem;
+  }
+
+  .app-header {
+    padding: 1rem 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .app-subtitle {
+    font-size: 0.875rem;
+  }
+
+  .app-main {
+    gap: 1.5rem;
+  }
+
+  .instructions {
+    padding: 1.5rem;
+  }
+
+  .instructions-content h2 {
+    font-size: 1.25rem;
+  }
+
+  .instructions-content ol {
+    padding-left: 1.25rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablets and small laptops (481px - 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .app {
+    padding: 1.5rem;
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .app-main {
+    gap: 2rem;
+  }
+}
+
+/* Medium devices (769px - 1024px) */
+@media (min-width: 769px) {
+  .app {
+    padding: 2rem;
+  }
+
+  .app-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .app-main {
+    gap: 2.5rem;
+  }
+}
+
+/* Large devices (1025px - 1440px) */
+@media (min-width: 1025px) {
+  .app-main {
+    gap: 3rem;
+  }
+
+  .instructions {
+    padding: 2.5rem;
+  }
+}
+
+/* Extra large devices (1441px - 1920px) */
+@media (min-width: 1441px) {
+  .app {
+    max-width: 1400px;
+  }
+}
+
+/* Ultra-wide displays (1920px+) */
+@media (min-width: 1920px) {
+  .app {
+    max-width: 1600px;
+  }
+
+  .app-header h1 {
+    font-size: 3rem;
+  }
+
+  .instructions {
+    padding: 3rem;
+  }
+}
